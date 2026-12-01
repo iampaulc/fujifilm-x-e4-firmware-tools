@@ -1,0 +1,30 @@
+{
+  "model": "X-E4",
+  "slug": "x-e4",
+  "processor": "Unknown",
+  "file": "FWUP0026.DAT",
+  "version": "2.01",
+  "kind": 6,
+  "status": "READ-ONLY",
+  "sha256": "ce80e4a88f0fffff998d3144ef51411d8285d16c06e4791c89cd36823769f8c2",
+  "streams": [
+    {
+      "file": "stream_00_0x260274.bin",
+      "offsetHex": "0x260274",
+      "wordBits": 32,
+      "baseHex": "0x1021000",
+      "entryHex": "0x129bb60",
+      "gzName": "stream_00_0x260274.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x5a0274.bin",
+      "offsetHex": "0x5a0274",
+      "wordBits": 32,
+      "baseHex": "0x1d85000",
+      "entryHex": "0x1d94588",
+      "gzName": "stream_01_0x5a0274.c.gz",
+      "funcs": 1
+    }
+  ]
+}
